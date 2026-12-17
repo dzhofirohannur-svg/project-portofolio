@@ -1,0 +1,214 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #202020;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 95%;
+    min-height: 540px;
+    margin: 20px auto;
+    background-color: #92956a;
+    position: relative;
+    overflow: hidden;
+}
+
+
+
+.sidebar {
+    width: 20%;
+    height: 100%;
+    min-height: 540px;
+    background-color: #b2bd83;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.coret {
+    color: white;
+    font-size: 40px;
+    margin: 20px;
+}
+
+.lingkaran {
+    width: 130px;
+    height: 130px;
+    background-color: #637958;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 30px;
+    left: -60px;
+}
+
+
+
+
+
+nav {
+    position: absolute;
+    top: 10px;
+    left: 25%;
+}
+
+nav a {
+    color: #263a1d;
+    text-decoration: none;
+    margin-right: 40px;
+    font-family: Georgia, serif;
+    font-size: 16px;
+}
+
+nav a:first-child {
+    background-color: aliceblue;
+    padding: 5px 20px;
+    border-radius: 50%;
+}
+
+
+
+main {
+    margin-left: 20%;
+    padding: 45px 30px;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    font-family: cursive;
+    font-style: italic;
+    font-size: 36px;
+    font-weight: normal;
+    margin-bottom: 45px;
+}
+
+
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.profile img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border: 3px solid black;
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: white;
+}
+
+.about h3 {
+    font-size: 18px;
+    white-space: nowrap;
+}
+
+.about p {
+    font-size: 17px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+
+
+.hiasan {
+    color: white;
+    font-size: 35px;
+    margin-top: 20px;
+    margin-left: 220px;
+}
+
+
+
+.quotes {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    color: white;
+    font-family: Georgia, serif;
+    margin-top: 65px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+    .profile {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .about {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .profile img {
+        width: 180px;
+    }
+
+    .quotes {
+        margin-top: 40px;
+        gap: 15px;
+    }
+}
+
+
+
+
+.project-page {
+    margin-left: 20%;
+    padding: 48px 30px;
+}
+
+.project-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.project-item img {
+    width: 270px;
+    height: 145px;
+    object-fit: cover;
+}
+
+
+
+nav a.active {
+    background-color: aliceblue;
+    padding: 5px 20px;
+    border-radius: 50%;
+} 
+
+.project-list p {
+    color: white;
+} 
+
+
+
+
+
+
+
+
+
+
+
+
+
